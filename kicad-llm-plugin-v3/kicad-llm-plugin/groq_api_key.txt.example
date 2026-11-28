@@ -1,0 +1,3 @@
+# Bu dosyayı "groq_api_key.txt" adıyla kopyalayın ve anahtarınızı yapıştırın.
+# Anahtar: https://console.groq.com/keys  (gsk_ ile başlar). groq_api_key.txt .gitignore'dadır; paylaşmayın.
+GROQ_API_KEY=gsk_BURAYA_ANAHTARINIZI_YAZIN

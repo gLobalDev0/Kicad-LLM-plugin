@@ -1,0 +1,4 @@
+# Görsel (fotoğraf) analizi için Groq çok-kipli model. Her satır bir model; sırayla denenir.
+# Llama 4 Scout 17 Tem 2026'da, qwen3.6-27b de 14 Eyl 2026 duyurusuyla Groq'ta kapatıldı.
+# Güncel görsel modeller: https://console.groq.com/docs/vision
+qwen/qwen3.8-27b

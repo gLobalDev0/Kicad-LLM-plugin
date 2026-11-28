@@ -1,0 +1,4 @@
+# Groq metin modeli — KiCad LLM her zaman bu dosyayı okur (GROQ_MODEL env'den önce).
+# Her satır bir model; kota/hata olursa sıradaki denenir (en sonda otomatik openai/gpt-oss-120b yedeği var).
+# llama-3.1-8b-instant ve llama-3.3-70b-versatile Groq'ta 16 Ağu 2026'da kapatıldı; kullanmayın.
+openai/gpt-oss-20b
